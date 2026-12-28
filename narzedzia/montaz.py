@@ -43,12 +43,12 @@ def bar(t):
     return np.array(im)
 def cap(t):
     ws=t.split(); best=[t]
-    if F(118).getlength(t)>760:
-        k=min(range(1,len(ws)),key=lambda k:max(F(118).getlength(' '.join(ws[:k])),F(118).getlength(' '.join(ws[k:]))))
+    if F(106).getlength(t)>700:
+        k=min(range(1,len(ws)),key=lambda k:max(F(106).getlength(' '.join(ws[:k])),F(106).getlength(' '.join(ws[k:]))))
         best=[' '.join(ws[:k]),' '.join(ws[k:])]
-    s=118
-    while max(F(s).getlength(l) for l in best)>800: s-=4
-    return box(best,s,34,(12,14,18,205),'white',14)
+    s=106
+    while max(F(s).getlength(l) for l in best)>740: s-=4
+    return box(best,s,36,(8,9,12,238),"white",34)
 CAP=[(t,cap(x)) for t,x in C]; BAR=[(a,b,bar(x)) for a,b,x in BARS]
 SRC=box(["źródło: Sejm"],20,1,(0,0,0,0),(255,255,255,215),0)
 def paste(im,ov,cx,cy,s=1.0):

@@ -12,13 +12,13 @@ Prywatne, nieoficjalne konto fanowskie. Dwie rolki dziennie: 7:00 i 20:00 czasu 
 ## Montaż
 - Hook na początku: 2-5 s najlepszego zdania z tego samego fragmentu, od pełnego początku zdania.
 - Kadr 9:16 na cały ekran. Zmiana kadru co 2-3,5 s, NIGDY szybciej niż 1,8 s. Zoom na przemian 1.0-1.05 i 1.25-1.35.
-- Napisy: białe wielkie litery na ciemnym tle, 2-5 słów, zgodne z tym, co SŁYCHAĆ (stenogram tylko pomaga z nazwiskami i pisownią).
-- Belki czerwone, ok. 2,5 s: start "NAPISZ KOMENTARZ 💬 I UDOSTĘPNIJ 🔄", środek "ZGADZASZ SIĘ? ZOSTAW LAJKA ❤️", dalej "PODAJ DALEJ 🔄", koniec "A TY CO MYŚLISZ? KOMENTUJ 💬".
+- Napisy: białe wielkie litery na wyraźnym, prawie czarnym, zaokrąglonym tle (styl jest w montaz.py, nie zmieniać), 2-5 słów, zgodne z tym, co SŁYCHAĆ (stenogram tylko pomaga z nazwiskami i pisownią).
+- Belki czerwone, ok. 3,5-4 s każda: start "NAPISZ KOMENTARZ 💬 I UDOSTĘPNIJ 🔄", środek "ZGADZASZ SIĘ? ZOSTAW LAJKA ❤️", dalej "PODAJ DALEJ 🔄", koniec "A TY CO MYŚLISZ? KOMENTUJ 💬".
 - Bez muzyki. Na obrazie bez nazwiska i daty, tylko malutkie "źródło: Sejm".
 - Nie używać miejsc, gdzie telewizja sejmowa pokazuje pasek z nazwiskiem (zwykle ok. 5-10 s po starcie). Nie wstawiać ujęć z innego momentu.
 
 ## Opis
-- Krótko, słowa kluczowe, bez hashtagów. Neutralnie: "Janusz Kowalski w Sejmie: temat, temat, temat. Nieoficjalne konto fanowskie, źródło: Sejm."
+- Bardzo krótko: 3-7 słów, same słowa kluczowe pod wyszukiwanie, bez hashtagów, np. "Tusk, zwolnienia i święta – mocne słowa w Sejmie". Nie trzeba za każdym razem pisać nazwiska posła. Informacja o koncie fanowskim jest w bio, źródło na filmie.
 - Zarzuty tylko jako słowa posła, nigdy jako fakt od nas.
 - Tytuł TikTok: krótki, do 60 znaków, jeśli zarzut to w cudzysłowie. Pierwszy komentarz: "Zgadzasz się? Napisz TAK albo NIE 👇 i podaj dalej!"
 
